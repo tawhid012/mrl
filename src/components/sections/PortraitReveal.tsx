@@ -35,7 +35,7 @@ export function PortraitReveal() {
             <div className="relative w-full aspect-[3/4] sm:aspect-[4/5] lg:aspect-[3/4] max-w-2xl mx-auto rounded-[32px] overflow-hidden">
               <ImageReveal>
                 <Image
-                  src="/images/ceo portrait.png"
+                  src="/images/ceo-portrait.png"
                   alt="Mehbubur Rahman Laskar"
                   fill
                   priority

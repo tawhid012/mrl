@@ -74,7 +74,7 @@ export default function CurrentWorkPage() {
               <div className="relative w-full aspect-[4/3] rounded-[32px] overflow-hidden">
                 <ImageReveal>
                   <Image
-                    src="/images/trader office.png"
+                    src="/images/trader-office.png"
                     alt="Workspace"
                     fill
                     className="object-cover"
@@ -85,7 +85,7 @@ export default function CurrentWorkPage() {
               <div className="relative w-full aspect-[4/3] rounded-[32px] overflow-hidden">
                 <ImageReveal delay={0.2}>
                   <Image
-                    src="/images/international speaker.png"
+                    src="/images/international-speaker.png"
                     alt="Speaking at event"
                     fill
                     className="object-cover"

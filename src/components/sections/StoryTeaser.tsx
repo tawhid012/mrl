@@ -15,7 +15,7 @@ export function StoryTeaser() {
           <div className="relative w-full aspect-[4/3] rounded-[32px] overflow-hidden">
             <ImageReveal>
               <Image
-                src="/images/mentor and educator.png"
+                src="/images/mentor-and-educator.png"
                 alt="Mehbubur Rahman Laskar speaking and educating"
                 fill
                 className="object-cover object-center"

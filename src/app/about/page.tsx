@@ -37,7 +37,7 @@ export default function AboutPage() {
               <div className="relative w-full aspect-[3/4] rounded-[32px] overflow-hidden">
                 <ImageReveal>
                   <Image
-                    src="/images/ceo portrait.png"
+                    src="/images/ceo-portrait.png"
                     alt="Mehbubur Rahman Laskar"
                     fill
                     className="object-cover object-top"
@@ -116,7 +116,7 @@ export default function AboutPage() {
           <FadeIn>
             <div className="relative w-full aspect-[16/9] md:aspect-[21/9] rounded-[32px] overflow-hidden">
               <Image
-                src="/images/trader office.png"
+                src="/images/trader-office.png"
                 alt="Workspace"
                 fill
                 className="object-cover object-center"
