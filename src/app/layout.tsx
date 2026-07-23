@@ -19,6 +19,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://example.com"),
   title: {
     default: "Mehbubur Rahman Laskar",
     template: "%s — Mehbubur Rahman Laskar",
